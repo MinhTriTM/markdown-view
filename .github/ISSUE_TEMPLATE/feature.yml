@@ -1,0 +1,12 @@
+name: Đề xuất tính năng
+description: Đề xuất cải tiến theo lộ trình
+title: "[Feature] "
+labels: [enhancement]
+body:
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Đề xuất
+      description: Vấn đề, giải pháp mong muốn, nền tảng liên quan và tiêu chí hoàn thành.
+    validations:
+      required: true
